@@ -6,13 +6,13 @@ function Home({isDarkMode}) {
   return (
     <section id="about" className="home animate">
         <div className="home-p-and-buttons">
-          <p className='home-p'>Hi there! I’m a <strong>Software Developer</strong> with a <strong>B.Sc.</strong> in <strong>Computer Science</strong>, 
-            passionate about machine learning, algorithms, and software development.
-            I enjoy exploring new technologies, learning new concepts, and creating innovative solutions.
+          <p className='home-p'>Hi, I’m <strong>Ido Shenbach</strong>, a <strong>Software Engineer</strong> at <strong>DriveNets</strong> and a
+            <strong> B.Sc. Computer Science</strong> graduate. I develop software for distributed network systems,
+            with a focus on reliable cluster coordination, upgrades, and high-availability workflows.
           </p>
           <p className='home-p'>
-            I’m always looking for my next challenge - whether it’s diving deeper into cutting-edge AI technology, 
-            tackling complex algorithms, or contributing to impactful projects in tech.
+            I work primarily with <strong>C</strong> and <strong>Python</strong>, and enjoy solving complex systems problems
+            across Linux infrastructure, networking, automation, and concurrent software.
           </p>
           <div className="home-buttons">
             <a href="./Ido Shenbach CV.pdf" className={`home-cv-button ${isDarkMode ? 'dark-mode' : 'light-mode'}`} target="_blank" rel="noopener noreferrer">

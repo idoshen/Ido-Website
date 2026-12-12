@@ -33,7 +33,7 @@ function Contact() {
         </div>
       </div>
       <div className='contact-rights animate'>
-          <p className='contact-rights-text'>&copy; 2025 Ido Shenbach. All rights reserved.</p>
+          <p className='contact-rights-text'>&copy; 2026 Ido Shenbach. All rights reserved.</p>
           {/* <p className='contact-rights-text'>Mark?</p> */}
       </div>
     </section>

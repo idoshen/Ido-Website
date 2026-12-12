@@ -9,9 +9,12 @@ function Skills() {
     return (
         <div className="dark-background">
             <section id='skills' className="skills">
+                <div className="skills-heading">
+                    <p className="section-eyebrow">Skills</p>
+                </div>
                 <ProgrammingLang />
-                <Web />
                 <PlatformAndFrame />
+                <Web />
                 <MachineLearning />
             </section>
         </div>

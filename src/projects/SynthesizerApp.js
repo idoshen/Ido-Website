@@ -7,6 +7,7 @@ function SynthesizerApp({isDarkMode}) {
 
   return (
     <section id="projects" className="project ">
+      <p className="section-eyebrow">Projects</p>
       <div className="project-container left-to-right">
         <div className='project-media-container-right-to-left'>
           <img src={SynthesizerImage} alt='maze' className='project-media square'></img>

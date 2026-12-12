@@ -2,6 +2,7 @@ import React, {useState, useEffect} from 'react';
 import './App.css';
 import Header from './layouts/Header/Header';
 import Home from './pages/Home';
+import Experience from './pages/Experience';
 import Skills from './skills/Skills';
 import SynthesizerApp from './projects/SynthesizerApp';
 import MazeGeneratorAndSolver from './projects/MazeGeneratorAndSolver';
@@ -39,12 +40,13 @@ function App() {
 
         <Home isDarkMode={isDarkMode} />
 
+        <Experience isDarkMode={isDarkMode} />
+        <Skills isDarkMode={isDarkMode} />
+
         <SynthesizerApp isDarkMode={isDarkMode} />
         <MazeGeneratorAndSolver isDarkMode={isDarkMode} />
         <Wordle isDarkMode={isDarkMode} />
         <HTTPServer isDarkMode={isDarkMode} />
-        
-        <Skills isDarkMode={isDarkMode} />
 
         <Contact isDarkMode={isDarkMode} />
 

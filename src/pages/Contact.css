@@ -13,7 +13,8 @@
 .contact-title {
     display: flex;
     justify-content: center;
-    align-items: end;
+    align-items: center;
+    flex-direction: column;
 }
 
 .contact-p {

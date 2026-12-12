@@ -4,6 +4,7 @@ import JavaIcon from '../assets/icons/Java.svg';
 import CIcon from '../assets/icons/C.svg';
 import PythonIcon from '../assets/icons/Python.svg';
 import CSharpIcon from '../assets/icons/CSharp.svg';
+import RustIcon from '../assets/icons/Rust.svg';
 
 function ProgrammingLang() {
     return (
@@ -23,6 +24,9 @@ function ProgrammingLang() {
                 </div>
                 <div>
                 <img src={CSharpIcon} alt="C#" className="icon"></img>
+                </div>
+                <div>
+                <img src={RustIcon} alt="Rust" className="icon"></img>
                 </div>
             </div>
         </div>

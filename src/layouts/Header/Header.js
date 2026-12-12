@@ -26,15 +26,16 @@ const Header = ({ isDarkMode }) => {
             </div>
             <div>
                 <div className='center-container'>
-                <div className={`header-job-container ${isDarkMode ? 'dark-mode' : 'light-mode'}`}>Software Developer</div>
+                <div className={`header-job-container ${isDarkMode ? 'dark-mode' : 'light-mode'}`}>Software Engineer</div>
             </div>  
             </div>
             <div className='header-navigation-container'>
                 <nav className={`navigation ${isDarkMode ? 'dark-mode' : 'light-mode'}`}>
                     <ul>
                         <li><a href="#about">About</a></li>
-                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#experience">Experience</a></li>
                         <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
                         <li><a href="#contact">Contact</a></li>
                     </ul>
                 </nav>
