@@ -1,4 +1,4 @@
-import React, {useState, useEffect} from 'react';
+import React from 'react';
 import './App.css';
 import Header from './layouts/Header/Header';
 import Home from './pages/Home';
@@ -12,6 +12,7 @@ import Contact from './pages/Contact';
 import { Analytics } from "@vercel/analytics/react"
 import { SpeedInsights } from "@vercel/speed-insights/react"
 
+/*
 const useDarkMode = () => {
   const [isDarkMode, setIsDarkMode] = useState(
     window.matchMedia("(prefers-color-scheme: dark)").matches
@@ -27,10 +28,10 @@ const useDarkMode = () => {
 
   return isDarkMode;
 };
+*/
 
 function App() {
 
-  // const isDarkMode = useDarkMode();
   const isDarkMode = true; // Fix the dark mode for now
 
   return (
