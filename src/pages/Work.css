@@ -1,26 +1,26 @@
-.experience {
-  padding: 60px 0 100px;
+.work {
+  padding: 35px 0 40px;
 }
 
-.experience-heading {
+.work-heading {
   margin-bottom: 30px;
 }
 
-.experience-meta {
+.work-meta {
   display: flex;
   gap: 12px;
   margin-top: 10px;
   color: hsl(0, 0%, 75%);
 }
 
-.experience-card {
+.work-card {
   border: 2px solid #5CDB95;
   border-radius: 12px;
   background-color: #20212d;
   padding: 35px;
 }
 
-.experience-summary {
+.work-summary {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
@@ -28,11 +28,11 @@
   margin-bottom: 25px;
 }
 
-.experience-summary p {
+.work-summary p {
   max-width: 760px;
 }
 
-.experience-period {
+.work-period {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
@@ -40,34 +40,34 @@
   flex-shrink: 0;
 }
 
-.experience-date {
+.work-date {
   color: #5CDB95;
   font-size: 16px;
   text-align: right;
 }
 
-.experience-tenure {
+.work-tenure {
   color: hsl(0, 0%, 75%);
   font-size: 14px;
 }
 
-.experience-list {
+.work-list {
   margin-left: 20px;
   margin-bottom: 30px;
   font-size: 18px;
 }
 
-.experience-list li {
+.work-list li {
   margin-bottom: 12px;
 }
 
-.experience-tags {
+.work-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
 }
 
-.experience-tag {
+.work-tag {
   border: 2px solid #5CDB95;
   border-radius: 5px;
   color: #5CDB95;
@@ -76,40 +76,40 @@
 }
 
 @media (max-width: 1025px) {
-  .experience {
-    padding: 40px 0 70px;
+  .work {
+    padding: 30px 0 35px;
   }
 
-  .experience-summary {
+  .work-summary {
     flex-direction: column;
     gap: 12px;
   }
 
-  .experience-period {
+  .work-period {
     align-items: flex-start;
   }
 
-  .experience-date {
+  .work-date {
     text-align: left;
   }
 
-  .experience-list {
+  .work-list {
     font-size: 16px;
   }
 }
 
 @media (max-width: 650px) {
-  .experience {
+  .work {
     margin: 0 20px;
-    padding: 30px 0 50px;
+    padding: 20px 0 25px;
   }
 
-  .experience-meta {
+  .work-meta {
     flex-direction: column;
     gap: 4px;
   }
 
-  .experience-card {
+  .work-card {
     padding: 22px 18px;
   }
 }

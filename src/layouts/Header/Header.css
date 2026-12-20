@@ -109,6 +109,13 @@ header {
   .navigation ul li a {
     font-size: 15px;
   }
+
+  .navigation ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 18px;
+    row-gap: 8px;
+  }
   
   .header-job-container {
     display: none;
@@ -156,10 +163,13 @@ header {
     width: 100%;
   }
   .navigation ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
+    flex-wrap: nowrap;
     justify-content: space-between;
+    column-gap: 0;
+  }
+
+  .navigation ul li a {
+    font-size: 14px;
+    white-space: nowrap;
   }
 }

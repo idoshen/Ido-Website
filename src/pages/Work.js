@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
-import './Experience.css';
+import './Work.css';
 
-function Experience({ isDarkMode }) {
+function Work({ isDarkMode }) {
   const [currentDate, setCurrentDate] = useState(() => new Date());
 
   useEffect(() => {
@@ -15,44 +15,44 @@ function Experience({ isDarkMode }) {
   );
   const yearsAtDriveNets = Math.floor(monthsAtDriveNets / 12);
   const remainingMonths = monthsAtDriveNets % 12;
-  const experienceDuration = [
+  const workDuration = [
     yearsAtDriveNets > 0 && `${yearsAtDriveNets} ${yearsAtDriveNets === 1 ? 'year' : 'years'}`,
     remainingMonths > 0 && `${remainingMonths} ${remainingMonths === 1 ? 'month' : 'months'}`,
   ].filter(Boolean).join(', ') || 'Less than a month';
 
   return (
-    <section id="experience" className="experience animate">
-      <div className="experience-heading">
-        <p className="section-eyebrow">Experience</p>
+    <section id="work" className="work animate">
+      <div className="work-heading">
+        <p className="section-eyebrow">Work</p>
         <h1>Software Engineer</h1>
-        <div className="experience-meta">
+        <div className="work-meta">
           <strong>DriveNets</strong>
           <span>Infrastructure Group · CMC Team</span>
         </div>
       </div>
 
-      <div className="experience-card">
-        <div className="experience-summary">
+      <div className="work-card">
+        <div className="work-summary">
           <p>
             I develop software that coordinates nodes in DriveNets’ distributed network operating system,
             enabling them to operate as a single, reliable network system.
           </p>
-          <div className="experience-period">
-            <span className="experience-date">July 2025 - Present</span>
-            <span className="experience-tenure">{experienceDuration}</span>
+          <div className="work-period">
+            <span className="work-date">July 2025 - Present</span>
+            <span className="work-tenure">{workDuration}</span>
           </div>
         </div>
 
-        <ul className="experience-list">
+        <ul className="work-list">
           <li>Build multithreaded C software for cluster version management, upgrades, and high availability.</li>
           <li>Develop internal and external RPCs and northbound management interfaces with Python.</li>
           <li>Apply in-depth networking knowledge to diagnose connectivity issues and design and develop link-redundancy mechanisms across control and fabric backplanes.</li>
           <li>Write automated tests to validate distributed system behavior and operational workflows.</li>
         </ul>
 
-        <div className="experience-tags" aria-label="Technologies used">
+        <div className="work-tags" aria-label="Technologies used">
           {['C', 'Python', 'Linux', 'Git', 'Jenkins', 'Docker', 'Docker Swarm', 'AWS'].map((tag) => (
-            <span key={tag} className={`experience-tag ${isDarkMode ? 'dark-mode' : 'light-mode'}`}>
+            <span key={tag} className={`work-tag ${isDarkMode ? 'dark-mode' : 'light-mode'}`}>
               {tag}
             </span>
           ))}
@@ -62,4 +62,4 @@ function Experience({ isDarkMode }) {
   );
 }
 
-export default Experience;
+export default Work;
